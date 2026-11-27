@@ -9,6 +9,8 @@ place in the assembler. Because of this if you want to make an array of bytes yo
 The assembler is very primitive and likely to break if things are done that are not expected. For instance, it doesn't have a way to handle a number larger than a single byte.
 It may not break with it but it will fail to correctly store the whole number in the rom.
 
+In order to put a comment in the code you just use ;
+
 trap
 jprr
 jpir
