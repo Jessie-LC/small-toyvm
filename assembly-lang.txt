@@ -1,0 +1,49 @@
+This is a very simple assembly language. The full list of instructions is found at the bottom of this file and the full list of assembler directives can be found just above 
+that.
+
+Registers are denoted via the $ key and any of the first four letters of the alphabet. Using any of the other letters will be treated as accessing register A. They are also
+not recognized if $ is not in front of them and the assembler will error out.
+Raw integer values are denoted via hexadecimal numbers. They are expected to be hexadecimal and will return incorrect results if not. These are always parsed and inserted in
+place in the assembler. Because of this if you want to make an array of bytes you just type several bytes in a row. This can be seen in hello.asm.
+
+The assembler is very primitive and likely to break if things are done that are not expected. For instance, it doesn't have a way to handle a number larger than a single byte.
+It may not break with it but it will fail to correctly store the whole number in the rom.
+
+trap
+jprr
+jpir
+jpra
+jpia
+bnrr
+bnir
+bnra
+bnia
+bzrr
+bzir
+bzra
+bzia
+bslr
+bsli
+bsrr
+bsri
+bntr
+banr
+bnti
+bani
+addr
+subr
+mulr
+divr
+addi
+subi
+muli
+divi
+ldri
+mvra
+mvar
+mrra
+mrar
+mraa
+mova
+movr
+noop
