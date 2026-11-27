@@ -1,0 +1,1 @@
+I am putting this all in the public domain.
